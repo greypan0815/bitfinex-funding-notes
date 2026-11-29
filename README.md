@@ -43,7 +43,7 @@ If you build tools on the public API, the Go libraries [bitfinex-funding-go](htt
 
 ## 繁體中文
 
-這裡整理 Bitfinex Funding（放貸）的觀念說明與開發者筆記：各種利率類型的意思、offer 怎麼成交、自動化工具需要哪些 API 權限，以及公開 API 怎麼表示 Funding 資料。完整文章放在 [Bit-Riches 官網](https://www.bit-riches.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=bitfinex-funding-notes')，這裡保留每篇的摘要，以及官網放不下的開發者筆記。
+這裡整理 Bitfinex Funding（放貸）的觀念說明與開發者筆記：各種利率類型的意思、offer 怎麼成交、自動化工具需要哪些 API 權限，以及公開 API 怎麼表示 Funding 資料。完整文章放在 [Bit-Riches 官網](https://www.bit-riches.com/?utm_source=github&utm_medium=referral&utm_campaign=oss&utm_content=bitfinex-funding-notes)，這裡保留每篇的摘要，以及官網放不下的開發者筆記。
 
 內容只說明運作方式，不含市場利率、收益數字，也不推薦任何平台，不構成投資建議。使用前請以 [Bitfinex 官方文件](https://docs.bitfinex.com/) 為準。
 

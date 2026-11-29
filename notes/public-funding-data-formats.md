@@ -21,6 +21,7 @@ The same rows arrive on the WebSocket `trades` channel.
 ### Rate limits
 
 Bitfinex documents request limits that differ by endpoint (10 to 90 requests per minute), a 60-second block for an IP address that exceeds them, and the error string `ERR_RATE_LIMIT`: [Requirements and limitations](https://docs.bitfinex.com/docs/requirements-and-limitations). Space requests out and back off after a rate-limit error instead of retrying immediately.
+
 ## Funding book over WebSocket
 
 Connect to `wss://api-pub.bitfinex.com/ws/2`, then enable sequence numbers and subscribe:

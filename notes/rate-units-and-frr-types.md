@@ -29,8 +29,8 @@ The [submit funding offer reference](https://docs.bitfinex.com/reference/rest-au
 | --- | --- | --- |
 | Fixed rate (`LIMIT`) | Waits at the rate you submitted | Our understanding: the contract keeps that rate. The reference does not spell this out. |
 | FRR (`FRRDELTAVAR`, rate 0) | Follows the Flash Return Rate | Still follows FRR (documented for `FRRDELTAVAR`) |
-| FRR Delta Variable (`FRRDELTAVAR`) | FRR plus or minus your offset | Still follows FRR (documented) |
-| FRR Delta Fixed (`FRRDELTAFIX`) | FRR plus or minus your offset | The rate is fixed after matching (documented) |
+| FRR Delta Variable (`FRRDELTAVAR`) | FRR plus your offset (the reference says this offset can only be positive) | Still follows FRR (documented) |
+| FRR Delta Fixed (`FRRDELTAFIX`) | FRR plus or minus your offset (the reference allows a negative or positive offset) | The rate is fixed after matching (documented) |
 
 FRR is not a floor, a forecast or a recommendation. For Bitfinex's own description, see the support articles on [FRR](https://support.bitfinex.com/hc/en-us/articles/213919009-What-is-the-Bitfinex-Funding-Flash-Return-Rate) and [FRR Delta](https://support.bitfinex.com/hc/en-us/articles/115003284729-What-is-the-Bitfinex-Funding-FRR-Delta).
 
